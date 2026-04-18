@@ -1,0 +1,15 @@
+# Nmap 7.94SVN scan initiated Thu Mar 19 02:52:14 2026 as: nmap -sT -T4 --reason -oN /root/nsecproj_evidence/nmap_topports_reason.txt -oX /root/nsecproj_evidence/nmap_topports_reason.xml 10.128.153.162
+Nmap scan report for ip-10-128-153-162.eu-west-3.compute.internal (10.128.153.162)
+Host is up, received echo-reply ttl 64 (0.00055s latency).
+Not shown: 992 closed tcp ports (conn-refused)
+PORT    STATE SERVICE REASON
+22/tcp  open  ssh     syn-ack
+25/tcp  open  smtp    syn-ack
+80/tcp  open  http    syn-ack
+110/tcp open  pop3    syn-ack
+111/tcp open  rpcbind syn-ack
+143/tcp open  imap    syn-ack
+993/tcp open  imaps   syn-ack
+995/tcp open  pop3s   syn-ack
+
+# Nmap done at Thu Mar 19 02:52:14 2026 -- 1 IP address (1 host up) scanned in 0.12 seconds

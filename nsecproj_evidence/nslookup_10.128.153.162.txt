@@ -1,0 +1,4 @@
+162.153.128.10.in-addr.arpa	name = ip-10-128-153-162.eu-west-3.compute.internal.
+
+Authoritative answers can be found from:
+

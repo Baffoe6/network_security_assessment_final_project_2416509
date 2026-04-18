@@ -1,0 +1,46 @@
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN = debra2.thm.local
+   i:CN = debra2.thm.local
+   a:PKEY: rsaEncryption, 2048 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Aug 10 12:10:58 2021 GMT; NotAfter: Aug  8 12:10:58 2031 GMT
+-----BEGIN CERTIFICATE-----
+MIICxjCCAa6gAwIBAgIJANeIm5es2Zv0MA0GCSqGSIb3DQEBCwUAMBsxGTAXBgNV
+BAMMEGRlYnJhMi50aG0ubG9jYWwwHhcNMjEwODEwMTIxMDU4WhcNMzEwODA4MTIx
+MDU4WjAbMRkwFwYDVQQDDBBkZWJyYTIudGhtLmxvY2FsMIIBIjANBgkqhkiG9w0B
+AQEFAAOCAQ8AMIIBCgKCAQEA3Zc92ztZErZBUvs9VjXFDCOXEOvFBUt0qeCjrpM4
+IFTDGSlOFcTFpQ2zxMoEbkJWLrXZx8Ny3NTEToKjnlztvCM09mDMoM3MW7eMAbTW
+8zMi6u6X2BqkogMTvRw51xCufu2M46RXjGZx2v6hN0n6Kz1VD/wx8qmP73u1Qc6+
+4eoCgBLQy0aXH81qXFspkn7EVUu28n6CayCrdrZjt6ssY3HQ6KJB9jMg2XL0MbpP
+2bMz92qfWQDx7qTk4Cv7pNFscWB6uKHWRKdoMDBHt3Zp5jC131Od9lW6FUd61ezr
+N/IkQaUzVt1Dpin1X7H5clhqYiPeBlefC9FjbYJroTxuhwIDAQABow0wCzAJBgNV
+HRMEAjAAMA0GCSqGSIb3DQEBCwUAA4IBAQDFKOD/4uxwXacw5fFSpjncJtw9+BEt
+0p0cqgofXdqme259FTVL1itUxPtegO5818mjTWe1/ClBhcN/GJPgtARw8PnxH4PS
+Ohs7GXrAJmgLJyQvLODu9xj90rKrDjEdUrLJmVJge0OvKIpsgNXU0g1TQ8V1aLsg
+sWLZt3rpUphEdt5N9qeKgTHD/qzo68s1Te7+PQmV4hbPVKilR1fKxf+yBRGhwBid
+vJk+RaSEGb2YUO755lEIchFRQBsdbdbGCrejijDidB9PStfgHq6hGMEC7RGoCvKu
+n+EUssaqtsaYt7mWUM3IlHBSi/mN1q+SimCNMau29xJT/IOr8K+f/XS3
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=CN = debra2.thm.local
+issuer=CN = debra2.thm.local
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: RSA-PSS
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 1502 bytes and written 406 bytes
+Verification error: self-signed certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 2048 bit
+Secure Renegotiation IS NOT supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 18 (self-signed certificate)
+---

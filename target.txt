@@ -1,0 +1,8 @@
+# Assessment target (in-scope only)
+# Environment: TryHackMe — testing is authorised within the TryHackMe platform and room rules.
+
+TARGET_IP=10.128.153.162
+ENVIRONMENT=TryHackMe
+SCOPE=10.128.153.162/32
+DATE_SCOPE_DEFINED=2025-03-19
+AUTHORISATION=TryHackMe lab/room scope; testing permitted under platform ToS and room instructions.

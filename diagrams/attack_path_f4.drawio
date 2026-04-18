@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net" version="21.0.0" type="device">
+  <diagram id="f4-attack-path" name="F4 SMTP MITM Attack Path">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title bar -->
+        <mxCell id="2" value="F4: Anonymous DH on SMTP STARTTLS – Man-in-the-Middle Attack Path  |  CVSS 3.1: 7.4 High  |  MITRE ATT&amp;CK: T1557, T1557.002"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;align=center;"
+          vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="1080" height="44" as="geometry" />
+        </mxCell>
+
+        <!-- Actor 1: Mail Client -->
+        <mxCell id="3" value="&lt;b&gt;Mail Client&lt;/b&gt;&lt;br&gt;(MUA / Mail User Agent)&lt;br&gt;e.g. Thunderbird, Outlook&lt;br&gt;&lt;br&gt;Initiates SMTP session and&lt;br&gt;requests STARTTLS upgrade"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;verticalAlign=top;spacingTop=8;"
+          vertex="1" parent="1">
+          <mxGeometry x="60" y="280" width="200" height="130" as="geometry" />
+        </mxCell>
+
+        <!-- Actor 2: MITM Attacker (centre, danger red) -->
+        <mxCell id="4" value="&lt;b&gt;MITM Attacker&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Network-adjacent position)&lt;/i&gt;&lt;br&gt;&lt;br&gt;Intercepts STARTTLS negotiation.&lt;br&gt;Proposes Anonymous DH (ADH).&lt;br&gt;No server certificate is presented&lt;br&gt;or verified — client cannot confirm&lt;br&gt;it is talking to the legitimate server.&lt;br&gt;&lt;br&gt;Position gained via:&lt;br&gt;• ARP Cache Poisoning (T1557.002)&lt;br&gt;• Rogue Wireless AP&lt;br&gt;• Compromised upstream router"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;verticalAlign=top;spacingTop=8;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="450" y="220" width="260" height="240" as="geometry" />
+        </mxCell>
+
+        <!-- Actor 3: Mail Server -->
+        <mxCell id="5" value="&lt;b&gt;Mail Server (Postfix)&lt;/b&gt;&lt;br&gt;SMTP / port 25&lt;br&gt;10.128.153.162 (debra2.thm.local)&lt;br&gt;&lt;br&gt;Configured to accept:&lt;br&gt;TLS_DH_anon_WITH_&lt;br&gt;CAMELLIA_128_CBC_SHA"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;verticalAlign=top;spacingTop=8;"
+          vertex="1" parent="1">
+          <mxGeometry x="890" y="270" width="220" height="160" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow 1: Client → MITM (EHLO / STARTTLS) -->
+        <mxCell id="6" value="① EHLO / STARTTLS request"
+          style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=9;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;"
+          edge="1" source="3" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow 2: MITM → Server (EHLO forwarded) -->
+        <mxCell id="7" value="② EHLO / STARTTLS (forwarded)"
+          style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=9;labelBackgroundColor=#ffffff;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;"
+          edge="1" source="4" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow 3: Server → MITM (ADH params, no cert) -->
+        <mxCell id="8" value="③ ADH key exchange params&lt;br&gt;(no certificate – unauthenticated)"
+          style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=9;labelBackgroundColor=#ffffff;exitX=0;exitY=0.65;exitDx=0;exitDy=0;entryX=1;entryY=0.65;entryDx=0;entryDy=0;"
+          edge="1" source="5" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow 4: MITM → Client (substituted params) -->
+        <mxCell id="9" value="④ Substituted key exchange&lt;br&gt;(client has no way to verify)"
+          style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=9;labelBackgroundColor=#ffffff;exitX=0;exitY=0.65;exitDx=0;exitDy=0;entryX=1;entryY=0.65;entryDx=0;entryDy=0;"
+          edge="1" source="4" target="3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- What MITM obtains (drop-shadow box below MITM actor) -->
+        <mxCell id="10" value="&lt;b&gt;MITM Gains Full Visibility:&lt;/b&gt;&lt;br&gt;• SASL credentials (AUTH username/password decrypted)&lt;br&gt;• Complete email message content (headers, body, attachments)&lt;br&gt;• Ability to rewrite messages, inject commands, or redirect delivery"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=9;align=left;spacingLeft=8;verticalAlign=top;spacingTop=6;"
+          vertex="1" parent="1">
+          <mxGeometry x="380" y="510" width="400" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow: MITM → MITM gains box -->
+        <mxCell id="11" value=""
+          style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;strokeColor=#b85450;"
+          edge="1" source="4" target="10" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Attack outcome panel -->
+        <mxCell id="12" value="&lt;b&gt;Attack Outcome:&lt;/b&gt; An attacker with a network-adjacent position can intercept and decrypt all SMTP session traffic — including credentials and email content — without triggering any TLS certificate error on the client.  Risk Score: 16 (High).  Evidence: nsecproj_evidence/nmap_vuln_scripts.txt, nsecproj_evidence/smtp_starttls_test.txt"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;align=left;spacingLeft=10;verticalAlign=middle;"
+          vertex="1" parent="1">
+          <mxGeometry x="60" y="630" width="830" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Remediation callout -->
+        <mxCell id="13" value="&lt;b&gt;R1 – Remediation:&lt;/b&gt; Postfix main.cf: smtpd_tls_mandatory_exclude_ciphers = aNULL,eNULL  |  smtpd_tls_protocols = !SSLv2,!SSLv3,!TLSv1,!TLSv1.1  |  smtpd_tls_security_level = encrypt"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=10;verticalAlign=middle;"
+          vertex="1" parent="1">
+          <mxGeometry x="60" y="710" width="1060" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Normal flow box (what SHOULD happen, top of diagram) -->
+        <mxCell id="14" value="✓ Normal (Hardened) State: Server presents CA-signed certificate. Client verifies certificate. ADH ciphers disabled. MITM cannot forge or intercept TLS session."
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=10;verticalAlign=middle;"
+          vertex="1" parent="1">
+          <mxGeometry x="900" y="490" width="220" height="80" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

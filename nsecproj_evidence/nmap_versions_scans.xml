@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Thu Mar 19 02:55:36 2026 as: nmap -sT -sV -sC -T4 -p 22,25,80,110,111,143,993,995 -oN /root/nsecproj_evidence/nmap_versions_scans.txt -oX /root/nsecproj_evidence/nmap_versions_scans.xml 10.128.153.162 -->
+<nmaprun scanner="nmap" args="nmap -sT -sV -sC -T4 -p 22,25,80,110,111,143,993,995 -oN /root/nsecproj_evidence/nmap_versions_scans.txt -oX /root/nsecproj_evidence/nmap_versions_scans.xml 10.128.153.162" start="1773888936" startstr="Thu Mar 19 02:55:36 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="8" services="22,25,80,110-111,143,993,995"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.128.153.162" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1773888937" endtime="1773888952"><status state="up" reason="reset" reason_ttl="64"/>
+<address addr="10.128.153.162" addrtype="ipv4"/>
+<hostnames>
+<hostname name="ip-10-128-153-162.eu-west-3.compute.internal" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="ssh" product="OpenSSH" version="9.2p1 Debian 2+deb12u3" extrainfo="protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.2p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service><script id="ssh-hostkey" output="&#xa;  256 df:35:64:d5:e3:58:13:5c:0a:47:f4:34:42:23:9f:a3 (ECDSA)&#xa;  256 11:33:36:92:01:2f:91:11:2c:7a:34:8b:4a:70:45:cf (ED25519)"><table>
+<elem key="key">AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBA7LBY7tafgW+skGYRBzUj4HbOr3UNP594CJAQYJARw6RSjeutUdyJ5rb5yoPLFCz27KIjGxpoDl7s2Rrv4+uYw=</elem>
+<elem key="type">ecdsa-sha2-nistp256</elem>
+<elem key="fingerprint">df3564d5e358135c0a47f43442239fa3</elem>
+<elem key="bits">256</elem>
+</table>
+<table>
+<elem key="key">AAAAC3NzaC1lZDI1NTE5AAAAIFCXETS4f0uwxFkmYo0kJSjVAQcSaHScq0v/8kmVP+9H</elem>
+<elem key="type">ssh-ed25519</elem>
+<elem key="fingerprint">11333692012f91112c7a348b4a7045cf</elem>
+<elem key="bits">256</elem>
+</table>
+</script></port>
+<port protocol="tcp" portid="25"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="smtp" product="Postfix smtpd" hostname=" debra2.thm.local" method="probed" conf="10"><cpe>cpe:/a:postfix:postfix</cpe></service><script id="smtp-commands" output="debra2.thm.local, PIPELINING, SIZE 10240000, VRFY, ETRN, STARTTLS, ENHANCEDSTATUSCODES, 8BITMIME, DSN, CHUNKING"/><script id="ssl-cert" output="Subject: commonName=debra2.thm.local&#xa;Not valid before: 2021-08-10T12:10:58&#xa;Not valid after:  2031-08-08T12:10:58"><table key="subject">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">DD973DDB3B5912B64152FB3D5635C50C239710EBC5054B74A9E0A3AE93382054C319294E15C4C5A50DB3C4CA046E42562EB5D9C7C372DCD4C44E82A39E5CEDBC2334F660CCA0CDCC5BB78C01B4D6F33322EAEE97D81AA4A20313BD1C39D710AE7EED8CE3A4578C6671DAFEA13749FA2B3D550FFC31F2A98FEF7BB541CEBEE1EA028012D0CB46971FCD6A5C5B29927EC4554BB6F27E826B20AB76B663B7AB2C6371D0E8A241F63320D972F431BA4FD9B333F76A9F5900F1EEA4E4E02BFBA4D16C71607AB8A1D644A768303047B77669E630B5DF539DF655BA15477AD5ECEB37F22441A53356DD43A629F55FB1F972586A6223DE06579F0BD1636D826BA13C6E87</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2021-08-10T12:10:58</elem>
+<elem key="notAfter">2031-08-08T12:10:58</elem>
+</table>
+<elem key="md5">7b003d66445acbd851a99168269c57df</elem>
+<elem key="sha1">46e4f9bb86aa0a5cdc45ebc07ba202deac66bbad</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIICxjCCAa6gAwIBAgIJANeIm5es2Zv0MA0GCSqGSIb3DQEBCwUAMBsxGTAXBgNV&#xa;BAMMEGRlYnJhMi50aG0ubG9jYWwwHhcNMjEwODEwMTIxMDU4WhcNMzEwODA4MTIx&#xa;MDU4WjAbMRkwFwYDVQQDDBBkZWJyYTIudGhtLmxvY2FsMIIBIjANBgkqhkiG9w0B&#xa;AQEFAAOCAQ8AMIIBCgKCAQEA3Zc92ztZErZBUvs9VjXFDCOXEOvFBUt0qeCjrpM4&#xa;IFTDGSlOFcTFpQ2zxMoEbkJWLrXZx8Ny3NTEToKjnlztvCM09mDMoM3MW7eMAbTW&#xa;8zMi6u6X2BqkogMTvRw51xCufu2M46RXjGZx2v6hN0n6Kz1VD/wx8qmP73u1Qc6+&#xa;4eoCgBLQy0aXH81qXFspkn7EVUu28n6CayCrdrZjt6ssY3HQ6KJB9jMg2XL0MbpP&#xa;2bMz92qfWQDx7qTk4Cv7pNFscWB6uKHWRKdoMDBHt3Zp5jC131Od9lW6FUd61ezr&#xa;N/IkQaUzVt1Dpin1X7H5clhqYiPeBlefC9FjbYJroTxuhwIDAQABow0wCzAJBgNV&#xa;HRMEAjAAMA0GCSqGSIb3DQEBCwUAA4IBAQDFKOD/4uxwXacw5fFSpjncJtw9+BEt&#xa;0p0cqgofXdqme259FTVL1itUxPtegO5818mjTWe1/ClBhcN/GJPgtARw8PnxH4PS&#xa;Ohs7GXrAJmgLJyQvLODu9xj90rKrDjEdUrLJmVJge0OvKIpsgNXU0g1TQ8V1aLsg&#xa;sWLZt3rpUphEdt5N9qeKgTHD/qzo68s1Te7+PQmV4hbPVKilR1fKxf+yBRGhwBid&#xa;vJk+RaSEGb2YUO755lEIchFRQBsdbdbGCrejijDidB9PStfgHq6hGMEC7RGoCvKu&#xa;n+EUssaqtsaYt7mWUM3IlHBSi/mN1q+SimCNMau29xJT/IOr8K+f/XS3&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="ssl-date" output="TLS randomness does not represent time"></script></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="nginx" version="1.22.1" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx:1.22.1</cpe></service><script id="http-title" output="Welcome to nginx on Debian!"><elem key="title">Welcome to nginx on Debian!</elem>
+</script><script id="http-server-header" output="nginx/1.22.1"><elem>nginx/1.22.1</elem>
+</script></port>
+<port protocol="tcp" portid="110"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="pop3" product="Dovecot pop3d" method="probed" conf="10"><cpe>cpe:/a:dovecot:dovecot</cpe></service><script id="ssl-date" output="TLS randomness does not represent time"></script><script id="pop3-capabilities" output="SASL PIPELINING STLS UIDL AUTH-RESP-CODE TOP RESP-CODES CAPA"/><script id="ssl-cert" output="Subject: commonName=debra2.thm.local&#xa;Not valid before: 2021-08-10T12:10:58&#xa;Not valid after:  2031-08-08T12:10:58"><table key="subject">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">DD973DDB3B5912B64152FB3D5635C50C239710EBC5054B74A9E0A3AE93382054C319294E15C4C5A50DB3C4CA046E42562EB5D9C7C372DCD4C44E82A39E5CEDBC2334F660CCA0CDCC5BB78C01B4D6F33322EAEE97D81AA4A20313BD1C39D710AE7EED8CE3A4578C6671DAFEA13749FA2B3D550FFC31F2A98FEF7BB541CEBEE1EA028012D0CB46971FCD6A5C5B29927EC4554BB6F27E826B20AB76B663B7AB2C6371D0E8A241F63320D972F431BA4FD9B333F76A9F5900F1EEA4E4E02BFBA4D16C71607AB8A1D644A768303047B77669E630B5DF539DF655BA15477AD5ECEB37F22441A53356DD43A629F55FB1F972586A6223DE06579F0BD1636D826BA13C6E87</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2021-08-10T12:10:58</elem>
+<elem key="notAfter">2031-08-08T12:10:58</elem>
+</table>
+<elem key="md5">7b003d66445acbd851a99168269c57df</elem>
+<elem key="sha1">46e4f9bb86aa0a5cdc45ebc07ba202deac66bbad</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIICxjCCAa6gAwIBAgIJANeIm5es2Zv0MA0GCSqGSIb3DQEBCwUAMBsxGTAXBgNV&#xa;BAMMEGRlYnJhMi50aG0ubG9jYWwwHhcNMjEwODEwMTIxMDU4WhcNMzEwODA4MTIx&#xa;MDU4WjAbMRkwFwYDVQQDDBBkZWJyYTIudGhtLmxvY2FsMIIBIjANBgkqhkiG9w0B&#xa;AQEFAAOCAQ8AMIIBCgKCAQEA3Zc92ztZErZBUvs9VjXFDCOXEOvFBUt0qeCjrpM4&#xa;IFTDGSlOFcTFpQ2zxMoEbkJWLrXZx8Ny3NTEToKjnlztvCM09mDMoM3MW7eMAbTW&#xa;8zMi6u6X2BqkogMTvRw51xCufu2M46RXjGZx2v6hN0n6Kz1VD/wx8qmP73u1Qc6+&#xa;4eoCgBLQy0aXH81qXFspkn7EVUu28n6CayCrdrZjt6ssY3HQ6KJB9jMg2XL0MbpP&#xa;2bMz92qfWQDx7qTk4Cv7pNFscWB6uKHWRKdoMDBHt3Zp5jC131Od9lW6FUd61ezr&#xa;N/IkQaUzVt1Dpin1X7H5clhqYiPeBlefC9FjbYJroTxuhwIDAQABow0wCzAJBgNV&#xa;HRMEAjAAMA0GCSqGSIb3DQEBCwUAA4IBAQDFKOD/4uxwXacw5fFSpjncJtw9+BEt&#xa;0p0cqgofXdqme259FTVL1itUxPtegO5818mjTWe1/ClBhcN/GJPgtARw8PnxH4PS&#xa;Ohs7GXrAJmgLJyQvLODu9xj90rKrDjEdUrLJmVJge0OvKIpsgNXU0g1TQ8V1aLsg&#xa;sWLZt3rpUphEdt5N9qeKgTHD/qzo68s1Te7+PQmV4hbPVKilR1fKxf+yBRGhwBid&#xa;vJk+RaSEGb2YUO755lEIchFRQBsdbdbGCrejijDidB9PStfgHq6hGMEC7RGoCvKu&#xa;n+EUssaqtsaYt7mWUM3IlHBSi/mN1q+SimCNMau29xJT/IOr8K+f/XS3&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script></port>
+<port protocol="tcp" portid="111"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="rpcbind" version="2-4" extrainfo="RPC #100000" method="probed" conf="10"/><script id="rpcinfo" output="&#xa;  program version    port/proto  service&#xa;  100000  2,3,4        111/tcp   rpcbind&#xa;  100000  2,3,4        111/udp   rpcbind&#xa;  100000  3,4          111/tcp6  rpcbind&#xa;  100000  3,4          111/udp6  rpcbind&#xa;"><table key="100000">
+<table key="local">
+<elem key="addr">/run/rpcbind.sock</elem>
+<elem key="owner">superuser</elem>
+<table key="version">
+<elem>3</elem>
+<elem>4</elem>
+</table>
+</table>
+<table key="udp6">
+<elem key="port">111</elem>
+<elem key="addr">::</elem>
+<elem key="owner">superuser</elem>
+<table key="version">
+<elem>3</elem>
+<elem>4</elem>
+</table>
+</table>
+<table key="tcp6">
+<elem key="port">111</elem>
+<elem key="addr">::</elem>
+<elem key="owner">superuser</elem>
+<table key="version">
+<elem>3</elem>
+<elem>4</elem>
+</table>
+</table>
+<table key="udp">
+<elem key="port">111</elem>
+<elem key="addr">0.0.0.0</elem>
+<elem key="owner">superuser</elem>
+<table key="version">
+<elem>2</elem>
+<elem>3</elem>
+<elem>4</elem>
+</table>
+</table>
+<table key="tcp">
+<elem key="port">111</elem>
+<elem key="addr">0.0.0.0</elem>
+<elem key="owner">superuser</elem>
+<table key="version">
+<elem>2</elem>
+<elem>3</elem>
+<elem>4</elem>
+</table>
+</table>
+</table>
+</script></port>
+<port protocol="tcp" portid="143"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="imap" product="Dovecot imapd" method="probed" conf="10"><cpe>cpe:/a:dovecot:dovecot</cpe></service><script id="imap-capabilities" output="LOGIN-REFERRALS IMAP4rev1 more capabilities have LITERAL+ ID post-login STARTTLS listed Pre-login SASL-IR OK LOGINDISABLEDA0001 IDLE ENABLE"/><script id="ssl-date" output="TLS randomness does not represent time"></script><script id="ssl-cert" output="Subject: commonName=debra2.thm.local&#xa;Not valid before: 2021-08-10T12:10:58&#xa;Not valid after:  2031-08-08T12:10:58"><table key="subject">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">DD973DDB3B5912B64152FB3D5635C50C239710EBC5054B74A9E0A3AE93382054C319294E15C4C5A50DB3C4CA046E42562EB5D9C7C372DCD4C44E82A39E5CEDBC2334F660CCA0CDCC5BB78C01B4D6F33322EAEE97D81AA4A20313BD1C39D710AE7EED8CE3A4578C6671DAFEA13749FA2B3D550FFC31F2A98FEF7BB541CEBEE1EA028012D0CB46971FCD6A5C5B29927EC4554BB6F27E826B20AB76B663B7AB2C6371D0E8A241F63320D972F431BA4FD9B333F76A9F5900F1EEA4E4E02BFBA4D16C71607AB8A1D644A768303047B77669E630B5DF539DF655BA15477AD5ECEB37F22441A53356DD43A629F55FB1F972586A6223DE06579F0BD1636D826BA13C6E87</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2021-08-10T12:10:58</elem>
+<elem key="notAfter">2031-08-08T12:10:58</elem>
+</table>
+<elem key="md5">7b003d66445acbd851a99168269c57df</elem>
+<elem key="sha1">46e4f9bb86aa0a5cdc45ebc07ba202deac66bbad</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIICxjCCAa6gAwIBAgIJANeIm5es2Zv0MA0GCSqGSIb3DQEBCwUAMBsxGTAXBgNV&#xa;BAMMEGRlYnJhMi50aG0ubG9jYWwwHhcNMjEwODEwMTIxMDU4WhcNMzEwODA4MTIx&#xa;MDU4WjAbMRkwFwYDVQQDDBBkZWJyYTIudGhtLmxvY2FsMIIBIjANBgkqhkiG9w0B&#xa;AQEFAAOCAQ8AMIIBCgKCAQEA3Zc92ztZErZBUvs9VjXFDCOXEOvFBUt0qeCjrpM4&#xa;IFTDGSlOFcTFpQ2zxMoEbkJWLrXZx8Ny3NTEToKjnlztvCM09mDMoM3MW7eMAbTW&#xa;8zMi6u6X2BqkogMTvRw51xCufu2M46RXjGZx2v6hN0n6Kz1VD/wx8qmP73u1Qc6+&#xa;4eoCgBLQy0aXH81qXFspkn7EVUu28n6CayCrdrZjt6ssY3HQ6KJB9jMg2XL0MbpP&#xa;2bMz92qfWQDx7qTk4Cv7pNFscWB6uKHWRKdoMDBHt3Zp5jC131Od9lW6FUd61ezr&#xa;N/IkQaUzVt1Dpin1X7H5clhqYiPeBlefC9FjbYJroTxuhwIDAQABow0wCzAJBgNV&#xa;HRMEAjAAMA0GCSqGSIb3DQEBCwUAA4IBAQDFKOD/4uxwXacw5fFSpjncJtw9+BEt&#xa;0p0cqgofXdqme259FTVL1itUxPtegO5818mjTWe1/ClBhcN/GJPgtARw8PnxH4PS&#xa;Ohs7GXrAJmgLJyQvLODu9xj90rKrDjEdUrLJmVJge0OvKIpsgNXU0g1TQ8V1aLsg&#xa;sWLZt3rpUphEdt5N9qeKgTHD/qzo68s1Te7+PQmV4hbPVKilR1fKxf+yBRGhwBid&#xa;vJk+RaSEGb2YUO755lEIchFRQBsdbdbGCrejijDidB9PStfgHq6hGMEC7RGoCvKu&#xa;n+EUssaqtsaYt7mWUM3IlHBSi/mN1q+SimCNMau29xJT/IOr8K+f/XS3&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script></port>
+<port protocol="tcp" portid="993"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="imap" product="Dovecot imapd" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:dovecot:dovecot</cpe></service><script id="ssl-cert" output="Subject: commonName=debra2.thm.local&#xa;Not valid before: 2021-08-10T12:10:58&#xa;Not valid after:  2031-08-08T12:10:58"><table key="subject">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">DD973DDB3B5912B64152FB3D5635C50C239710EBC5054B74A9E0A3AE93382054C319294E15C4C5A50DB3C4CA046E42562EB5D9C7C372DCD4C44E82A39E5CEDBC2334F660CCA0CDCC5BB78C01B4D6F33322EAEE97D81AA4A20313BD1C39D710AE7EED8CE3A4578C6671DAFEA13749FA2B3D550FFC31F2A98FEF7BB541CEBEE1EA028012D0CB46971FCD6A5C5B29927EC4554BB6F27E826B20AB76B663B7AB2C6371D0E8A241F63320D972F431BA4FD9B333F76A9F5900F1EEA4E4E02BFBA4D16C71607AB8A1D644A768303047B77669E630B5DF539DF655BA15477AD5ECEB37F22441A53356DD43A629F55FB1F972586A6223DE06579F0BD1636D826BA13C6E87</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2021-08-10T12:10:58</elem>
+<elem key="notAfter">2031-08-08T12:10:58</elem>
+</table>
+<elem key="md5">7b003d66445acbd851a99168269c57df</elem>
+<elem key="sha1">46e4f9bb86aa0a5cdc45ebc07ba202deac66bbad</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIICxjCCAa6gAwIBAgIJANeIm5es2Zv0MA0GCSqGSIb3DQEBCwUAMBsxGTAXBgNV&#xa;BAMMEGRlYnJhMi50aG0ubG9jYWwwHhcNMjEwODEwMTIxMDU4WhcNMzEwODA4MTIx&#xa;MDU4WjAbMRkwFwYDVQQDDBBkZWJyYTIudGhtLmxvY2FsMIIBIjANBgkqhkiG9w0B&#xa;AQEFAAOCAQ8AMIIBCgKCAQEA3Zc92ztZErZBUvs9VjXFDCOXEOvFBUt0qeCjrpM4&#xa;IFTDGSlOFcTFpQ2zxMoEbkJWLrXZx8Ny3NTEToKjnlztvCM09mDMoM3MW7eMAbTW&#xa;8zMi6u6X2BqkogMTvRw51xCufu2M46RXjGZx2v6hN0n6Kz1VD/wx8qmP73u1Qc6+&#xa;4eoCgBLQy0aXH81qXFspkn7EVUu28n6CayCrdrZjt6ssY3HQ6KJB9jMg2XL0MbpP&#xa;2bMz92qfWQDx7qTk4Cv7pNFscWB6uKHWRKdoMDBHt3Zp5jC131Od9lW6FUd61ezr&#xa;N/IkQaUzVt1Dpin1X7H5clhqYiPeBlefC9FjbYJroTxuhwIDAQABow0wCzAJBgNV&#xa;HRMEAjAAMA0GCSqGSIb3DQEBCwUAA4IBAQDFKOD/4uxwXacw5fFSpjncJtw9+BEt&#xa;0p0cqgofXdqme259FTVL1itUxPtegO5818mjTWe1/ClBhcN/GJPgtARw8PnxH4PS&#xa;Ohs7GXrAJmgLJyQvLODu9xj90rKrDjEdUrLJmVJge0OvKIpsgNXU0g1TQ8V1aLsg&#xa;sWLZt3rpUphEdt5N9qeKgTHD/qzo68s1Te7+PQmV4hbPVKilR1fKxf+yBRGhwBid&#xa;vJk+RaSEGb2YUO755lEIchFRQBsdbdbGCrejijDidB9PStfgHq6hGMEC7RGoCvKu&#xa;n+EUssaqtsaYt7mWUM3IlHBSi/mN1q+SimCNMau29xJT/IOr8K+f/XS3&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="imap-capabilities" output="LOGIN-REFERRALS IMAP4rev1 capabilities more LITERAL+ ID have post-login listed Pre-login SASL-IR OK AUTH=PLAINA0001 IDLE ENABLE"/><script id="ssl-date" output="TLS randomness does not represent time"></script></port>
+<port protocol="tcp" portid="995"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="pop3" product="Dovecot pop3d" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:dovecot:dovecot</cpe></service><script id="ssl-cert" output="Subject: commonName=debra2.thm.local&#xa;Not valid before: 2021-08-10T12:10:58&#xa;Not valid after:  2031-08-08T12:10:58"><table key="subject">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">debra2.thm.local</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">DD973DDB3B5912B64152FB3D5635C50C239710EBC5054B74A9E0A3AE93382054C319294E15C4C5A50DB3C4CA046E42562EB5D9C7C372DCD4C44E82A39E5CEDBC2334F660CCA0CDCC5BB78C01B4D6F33322EAEE97D81AA4A20313BD1C39D710AE7EED8CE3A4578C6671DAFEA13749FA2B3D550FFC31F2A98FEF7BB541CEBEE1EA028012D0CB46971FCD6A5C5B29927EC4554BB6F27E826B20AB76B663B7AB2C6371D0E8A241F63320D972F431BA4FD9B333F76A9F5900F1EEA4E4E02BFBA4D16C71607AB8A1D644A768303047B77669E630B5DF539DF655BA15477AD5ECEB37F22441A53356DD43A629F55FB1F972586A6223DE06579F0BD1636D826BA13C6E87</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2021-08-10T12:10:58</elem>
+<elem key="notAfter">2031-08-08T12:10:58</elem>
+</table>
+<elem key="md5">7b003d66445acbd851a99168269c57df</elem>
+<elem key="sha1">46e4f9bb86aa0a5cdc45ebc07ba202deac66bbad</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIICxjCCAa6gAwIBAgIJANeIm5es2Zv0MA0GCSqGSIb3DQEBCwUAMBsxGTAXBgNV&#xa;BAMMEGRlYnJhMi50aG0ubG9jYWwwHhcNMjEwODEwMTIxMDU4WhcNMzEwODA4MTIx&#xa;MDU4WjAbMRkwFwYDVQQDDBBkZWJyYTIudGhtLmxvY2FsMIIBIjANBgkqhkiG9w0B&#xa;AQEFAAOCAQ8AMIIBCgKCAQEA3Zc92ztZErZBUvs9VjXFDCOXEOvFBUt0qeCjrpM4&#xa;IFTDGSlOFcTFpQ2zxMoEbkJWLrXZx8Ny3NTEToKjnlztvCM09mDMoM3MW7eMAbTW&#xa;8zMi6u6X2BqkogMTvRw51xCufu2M46RXjGZx2v6hN0n6Kz1VD/wx8qmP73u1Qc6+&#xa;4eoCgBLQy0aXH81qXFspkn7EVUu28n6CayCrdrZjt6ssY3HQ6KJB9jMg2XL0MbpP&#xa;2bMz92qfWQDx7qTk4Cv7pNFscWB6uKHWRKdoMDBHt3Zp5jC131Od9lW6FUd61ezr&#xa;N/IkQaUzVt1Dpin1X7H5clhqYiPeBlefC9FjbYJroTxuhwIDAQABow0wCzAJBgNV&#xa;HRMEAjAAMA0GCSqGSIb3DQEBCwUAA4IBAQDFKOD/4uxwXacw5fFSpjncJtw9+BEt&#xa;0p0cqgofXdqme259FTVL1itUxPtegO5818mjTWe1/ClBhcN/GJPgtARw8PnxH4PS&#xa;Ohs7GXrAJmgLJyQvLODu9xj90rKrDjEdUrLJmVJge0OvKIpsgNXU0g1TQ8V1aLsg&#xa;sWLZt3rpUphEdt5N9qeKgTHD/qzo68s1Te7+PQmV4hbPVKilR1fKxf+yBRGhwBid&#xa;vJk+RaSEGb2YUO755lEIchFRQBsdbdbGCrejijDidB9PStfgHq6hGMEC7RGoCvKu&#xa;n+EUssaqtsaYt7mWUM3IlHBSi/mN1q+SimCNMau29xJT/IOr8K+f/XS3&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="ssl-date" output="TLS randomness does not represent time"></script><script id="pop3-capabilities" output="SASL(PLAIN) PIPELINING AUTH-RESP-CODE UIDL USER TOP RESP-CODES CAPA"/></port>
+</ports>
+<times srtt="553" rttvar="684" to="100000"/>
+</host>
+<runstats><finished time="1773888952" timestr="Thu Mar 19 02:55:52 2026" summary="Nmap done at Thu Mar 19 02:55:52 2026; 1 IP address (1 host up) scanned in 15.85 seconds" elapsed="15.85" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

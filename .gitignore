@@ -1,0 +1,23 @@
+# OS and editor
+Thumbs.db
+.DS_Store
+*.swp
+*~
+desktop.ini
+
+# Temporary / backup
+*.bak
+*.tmp
+*.temp
+*.log
+*.orig
+
+# IDE (optional – uncomment if you don't want these in version control)
+# .idea/
+# .vscode/
+# *.sublime-*
+
+# Windows
+$RECYCLE.BIN/
+
+# Keep evidence and screenshots – do not ignore nsecproj_evidence/, screenshots/, scans/
